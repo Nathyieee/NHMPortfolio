@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Your Name] | IT Student Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Portfolio<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-btns">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="container hero-content">
+            <h1 class="fade-in">Hi, I'm <span class="highlight">Nathaniel H. Macalinao</span></h1>
+            <h2 class="typewriter">BS Information Technology Student</h2>
+            <p class="fade-in-delayed">A 3rd-year IT student specializing in Business Analytics, interested in system development and data-driven solutions.</p>
+            <div class="hero-btns fade-in-delayed">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#" class="btn btn-secondary">Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+        <div class="container grid-2">
+            <div class="about-img reveal">
+                <img src="https://via.placeholder.com/400x500" alt="Profile Image">
+            </div>
+            <div class="about-text reveal">
+                <h3>About Me</h3>
+                <p>I am passionate about bridging the gap between complex data and user-friendly technology. My journey in IT has led me to explore how Business Analytics can drive smarter system development decisions.</p>
+                <p>Currently seeking opportunities to apply my technical skills in real-world environments and contribute to innovative projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills section-padding bg-light">
+        <div class="container">
+            <h3 class="section-title">My Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <i class="fab fa-html5"></i>
+                    <h4>HTML / CSS</h4>
+                    <div class="progress-bar"><div class="progress" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fab fa-js"></i>
+                    <h4>JavaScript</h4>
+                    <div class="progress-bar"><div class="progress" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Data Analytics</h4>
+                    <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-card reveal">
+                    <i class="fas fa-code-branch"></i>
+                    <h4>System Dev</h4>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects section-padding">
+        <div class="container">
+            <h3 class="section-title">Featured Projects</h3>
+            <div class="project-grid">
+                <div class="project-card reveal">
+                    <img src="https://via.placeholder.com/600x400" alt="Project 1">
+                    <div class="project-info">
+                        <h4>Inventory Management System</h4>
+                        <p>A full-stack solution for tracking stock levels with real-time analytics.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm">Demo</a>
+                            <a href="#" class="btn-sm outline">Source</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <img src="https://via.placeholder.com/600x400" alt="Project 2">
+                    <div class="project-info">
+                        <h4>Sales Dashboard</h4>
+                        <p>Visualizing quarterly sales data using JavaScript charts and data filtering.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm">Demo</a>
+                            <a href="#" class="btn-sm outline">Source</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card reveal">
+                    <img src="https://via.placeholder.com/600x400" alt="Project 3">
+                    <div class="project-info">
+                        <h4>Business Insights Tool</h4>
+                        <p>Automation script developed to generate reports from raw CSV data.</p>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm">Demo</a>
+                            <a href="#" class="btn-sm outline">Source</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section-padding bg-light">
+        <div class="container">
+            <h3 class="section-title">Get In Touch</h3>
+            <div class="contact-wrapper">
+                <form id="contact-form" class="reveal">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div class="social-links reveal">
+                    <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-icon"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 [Your Name]. All rights reserved.</p>
+    </footer>
+
+    <button id="scroll-top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
